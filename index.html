@@ -1,0 +1,19 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" src="style.css">
+    <title>Risovalka</title>
+</head>
+<body>
+    <div class="controls">
+        <button id="clearBtn" type="button">Очистить</button>
+        <label>Цвет: <input type="color" id="colorPicker" value="#ff0000"></label>
+        <label>Скорость исчезновения: <input type="range" id="fadeSpeed" min="1" max="100" value="20"></label>
+    </div>
+    <canvas id="drawingCanvas"></canvas>
+    
+    <script src="script.js"></script>
+</body>
+</html>
